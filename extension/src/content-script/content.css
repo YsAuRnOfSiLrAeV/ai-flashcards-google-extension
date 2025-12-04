@@ -1,0 +1,37 @@
+[data-ff-toast-container='true'] {
+  position: fixed;
+  z-index: 999999;
+  top: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.ff-toast {
+  min-width: 220px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #0f172a;
+  background: rgba(248, 250, 252, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.18);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.ff-toast--success {
+  border-color: rgba(34, 197, 94, 0.35);
+}
+
+.ff-toast--error {
+  border-color: rgba(248, 113, 113, 0.35);
+}
+
+.ff-toast--hide {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
